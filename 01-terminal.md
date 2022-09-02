@@ -32,6 +32,12 @@ You can also write output from a command to a file, using the `>` character:
 - `ls > test.txt` will write the output of the ls command to a file called test.txt.
 - `echo "hello world" > hello.txt` will write the output of the echo command (the text "hello world") to a file called hello.txt.
 
+### Dollar sign
+
+When providing examples of command line commands and output, a dollar sign is used to indicate the difference between a command and output. A `$` means that you have to run that command.
+
+When a fragment only contains commands, no dollar signs are used.
+
 ## Warning
 
 Do not just copy-paste terminal statements whithout understanding what they do. If you are not sure, try to grasp them by using a tool like <https://explainshell.com/>
