@@ -1,0 +1,4 @@
+devine
+unstage
+xcode
+nano

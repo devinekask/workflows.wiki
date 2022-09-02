@@ -30,14 +30,20 @@ The name GIT is not an abbreviation, but a reference to Linus himself: it is sla
 
 Your files are stored in a repository. This repository contains information about the contents of the files, their name, location and history.
 
-- the contents of files are stored in blob objects
-- history is kept in commit objects
-- the structure is maintained in tree objects
+- The contents of files are stored in blob objects
+- History is kept in commit objects
+- The structure is maintained in tree objects
 
 If you have multiple files with the same content, the tree will reference the same blob object multiple times, saving storage.
 
-## A first repository
+## Git from the command line
 
 We will use git from the command line. There are some applications that allow you to execute git commands via a GUI, but if you want to perform more advanced actions you will have to go back to the command line anyway.
 
 Git is installed when you install the xcode command line tools. (or run `xcode-select –install`) So if you have already done this (for example to make Node.js work), you can get started right away. Another option (without the command line tools) is to download and install git from [http://git-scm.com/downloads](http://git-scm.com/downloads).
+
+## Resources
+
+<https://gitexplorer.com/>
+
+[Next: Create a repository](02-create-repo.md)

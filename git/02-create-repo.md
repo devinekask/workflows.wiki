@@ -22,3 +22,9 @@ $ git status
 # No commits yet
 # nothing to commit (create/copy files and use "git add" to track)
 ```
+
+## Heads up
+
+Be aware where exactly you initialize the new repository. You wouldn't be the first to accidentally put its whole documents directory under source control. If you are not entirely sure where you are, run the command `pwd` to **p**rint the current **w**orking **d**irectory.
+
+[Next: Make a commit](03-commit.md)

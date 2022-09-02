@@ -9,15 +9,23 @@ As a starter, have a look at [this article](https://www.freecodecamp.org/news/co
 The following commands should be easy for any developer to use:
 
 - `ls`: Display a list of files and folders in the current folder. If you also want to see the hidden files & the file attributes, you can run `ls -al`.
-- `cd foldername`: Navigates to the folder named after the command. This folder will then become the active folder in your Terminal. In this example, navigate to the folder named "foldername". Instead of a relative name (ie a name of a folder that is in the current active folder), you can also enter a full path (starting with a forward slash). Tip: you can drag a folder or file from your finder to the terminal window to place the full path to that folder or file in the window.
+- `cd foldername`: Navigates to the folder named after the command. This folder will then become the active folder in your Terminal. In this example, navigate to the folder named "folder name". Instead of a relative name (i.e. a name of a folder that is in the current active folder), you can also enter a full path (starting with a forward slash). Tip: you can drag a folder or file from your finder to the terminal window to place the full path to that folder or file in the window.
 - `cd ..`: Navigate to the parent directory so that it becomes the active directory.
-- `mkdir foldername`: create a folder with the name specified after the command. In this case, create a folder called "foldername" in the active folder.
+- `mkdir foldername`: create a folder with the name specified after the command. In this case, create a folder called "folder name" in the active folder.
 - `rm -d foldername`: delete a particular folder. This only works if the folder is empty. If you want to delete a non-empty folder, you can use additional options: `rm -rdf foldername` will delete the folder including subfolders and files.
 - `rm filename`: delete a specific file.
 - `mv originalname newname`: move or rename a file. You can also use absolute / relative paths to move files to another folder.
 - `cp originalname newname`: copy a file to a new location.
 - `cat filename`: display the contents of a particular file in your terminal window.
 - `echo "hello world"`: display the text between the quotes in the terminal window.
+
+### Options - and -- =
+
+[todo]
+
+### Hidden files
+
+[todo]
 
 ### Autocomplete
 
@@ -40,4 +48,6 @@ When a fragment only contains commands, no dollar signs are used.
 
 ## Warning
 
-Do not just copy-paste terminal statements whithout understanding what they do. If you are not sure, try to grasp them by using a tool like <https://explainshell.com/>
+Do not just copy-paste terminal statements without understanding what they do. If you are not sure, try to grasp them by using a tool like <https://explainshell.com/>
+
+[Next: Git intro](../git/01-git-intro.md)

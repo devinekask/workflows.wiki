@@ -1,0 +1,7 @@
+{"rule":"POSSESSIVE_APOSTROPHE","sentence":"^\\QYou wouldn't be the first to accidentally put its whole documents directory under source control.\\E$"}
+{"rule":"MISSING_GENITIVE","sentence":"^\\QLinux development was done in the early years with Bitkeeper VCS.\\E$"}
+{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QLinux development was done in the early years with Bitkeeper VCS.\\E$"}
+{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QHowever, in 2005 Bitkeeper imposed some additional restrictions on the free open source version, so that Linux could no longer be developed via this system.\\E$"}
+{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\Q.gitignore\\E$"}
+{"rule":"COMMA_PARENTHESIS_WHITESPACE","sentence":"^\\QA list of useful .gitignore files can be found here: https://github.com/github/gitignore\\E$"}
+{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QA list of useful .gitignore files can be found here: https://github.com/github/gitignore\\E$"}
