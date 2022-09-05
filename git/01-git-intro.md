@@ -46,4 +46,6 @@ Git is installed when you install the xcode command line tools. (or run `xcode-s
 
 <https://gitexplorer.com/>
 
+---
+
 [Next: Create a repository](02-create-repo.md)

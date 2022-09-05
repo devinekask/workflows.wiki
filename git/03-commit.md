@@ -82,7 +82,7 @@ $ git commit -m "changed world to devine"
 You can add and commit multiple changes in a single command of course. Edit the text, and create a second file:
 
 ```bash
-echo "hello development 3" > hello.txt
+echo "hello dev" > hello.txt
 echo "hello" > world.txt
 ```
 
@@ -118,8 +118,8 @@ Changes to be committed:
 Now both are staged for commit, and with a single commit you can log them into the git repository:
 
 ```bash
-$ git commit -m "welcome dev3 + new world file"
-  [main 9720321] welcome dev3 + new world file
+$ git commit -m "welcome + new world file"
+  [main 9720321] welcome + new world file
     2 files changed, 2 insertions(+), 1 deletion(-)
     create mode 100644 world.txt
 ```
@@ -133,3 +133,7 @@ We've seen before that with `git add .` you can stage all changes before commit.
 It is important to know how to work with git via the command line. Without understanding the basic commands, it is impossible to understand more complex commands that you will need sooner or later.
 
 That said, for some very common commands, it can become cumbersome to execute them all the time. Luckily for us, some GIT functionality is baked in VS Code already. See [this paragraph about commits](https://code.visualstudio.com/docs/editor/versioncontrol#_commit) for more information.
+
+---
+
+[Next: Undo changes](04-undo.md)

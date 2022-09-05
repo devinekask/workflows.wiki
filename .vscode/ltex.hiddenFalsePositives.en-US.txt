@@ -5,3 +5,7 @@
 {"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\Q.gitignore\\E$"}
 {"rule":"COMMA_PARENTHESIS_WHITESPACE","sentence":"^\\QA list of useful .gitignore files can be found here: https://github.com/github/gitignore\\E$"}
 {"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QA list of useful .gitignore files can be found here: https://github.com/github/gitignore\\E$"}
+{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QIt's just not that practical to work together from home, you have to make sure that your computer can be reached externally and everyone who works together must know your ip address or hostname.\\E$"}
+{"rule":"COMMA_PARENTHESIS_WHITESPACE","sentence":"^\\QOff course, you need a .gitignore file in your repo.\\E$"}
+{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QOff course, you need a .gitignore file in your repo.\\E$"}
+{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QOpen the txt-file in a text editor.\\E$"}

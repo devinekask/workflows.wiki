@@ -19,13 +19,9 @@ The following commands should be easy for any developer to use:
 - `cat filename`: display the contents of a particular file in your terminal window.
 - `echo "hello world"`: display the text between the quotes in the terminal window.
 
-### Options - and -- =
+TODO ### Options - and -- =
 
-[todo]
-
-### Hidden files
-
-[todo]
+TODO ### Hidden files
 
 ### Autocomplete
 
@@ -49,5 +45,7 @@ When a fragment only contains commands, no dollar signs are used.
 ## Warning
 
 Do not just copy-paste terminal statements without understanding what they do. If you are not sure, try to grasp them by using a tool like <https://explainshell.com/>
+
+---
 
 [Next: Git intro](../git/01-git-intro.md)
