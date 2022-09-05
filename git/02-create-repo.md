@@ -29,4 +29,4 @@ Be aware where exactly you initialize the new repository. You wouldn't be the fi
 
 ---
 
-[Next: Make a commit](03-commit.md)
+[Next: Make a commit](03-commit)

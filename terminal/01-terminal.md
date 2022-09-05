@@ -48,4 +48,4 @@ Do not just copy-paste terminal statements without understanding what they do. I
 
 ---
 
-[Next: Git intro](../git/01-git-intro.md)
+[Next: Git intro](../git/01-git-intro)

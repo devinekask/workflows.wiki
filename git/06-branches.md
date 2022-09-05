@@ -70,4 +70,4 @@ If you like to gain some more background information on this, you can [read this
 
 ---
 
-[Next: Collaboration](../collaboration/01-github-push.md)
+[Next: Collaboration](../collaboration/01-github-push)

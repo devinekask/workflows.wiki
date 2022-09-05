@@ -118,4 +118,4 @@ A list of useful .gitignore files can be found here: <https://github.com/github/
 
 ---
 
-[Next: Branches](06-branches.md)
+[Next: Branches](06-branches)

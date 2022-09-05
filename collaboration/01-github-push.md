@@ -107,4 +107,4 @@ When you view the repository through your browser, you will see that the content
 
 ---
 
-[Next: Pull](02-pull-rebase.md)
+[Next: Pull](02-pull-rebase)
