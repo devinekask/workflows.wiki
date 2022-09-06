@@ -2,4 +2,4 @@
 
 As developers, we need a lot of tools in our workflow.
 
-[Let's get started](terminal/01-terminal)
+[Let's get started](terminal-01)
