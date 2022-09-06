@@ -136,4 +136,4 @@ That said, for some very common commands, it can become cumbersome to execute th
 
 ---
 
-[Next: Undo changes](04-undo)
+[Next: Undo changes](git-04-undo)

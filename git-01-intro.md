@@ -48,4 +48,4 @@ Git is installed when you install the xcode command line tools. (or run `xcode-s
 
 ---
 
-[Next: Create a repository](02-create-repo)
+[Next: Create a repository](git-02-create-repo)

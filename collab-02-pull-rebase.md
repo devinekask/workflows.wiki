@@ -202,4 +202,4 @@ Push to the remote repository. Also pull in the projects folder so that both rep
 
 ---
 
-[Next: Merging and resolving conflicts](03-merge-conflicts)
+[Next: Merging and resolving conflicts](collab-03-merge-conflicts)
