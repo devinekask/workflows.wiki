@@ -62,4 +62,4 @@ There is no need to install npm on its own, it comes with the installation of No
 
 ---
 
-[Next: Packages in practice](packages-03-practice.md)
+[Next: Packages in practice](packages-03-practice)

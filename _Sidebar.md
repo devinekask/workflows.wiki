@@ -11,3 +11,7 @@
 - [Collaboration](collab-01-github-push)
   - [Pull and rebase](collab-02-pull-rebase)
   - [Merge conflicts](collab-03-merge-conflicts)
+- [Modules](packages-01-modules)
+  - [npm](packages-02-npm)
+  - [packages in practice](packages-03-practice)
+  - [advantages](packages-04-advantages)

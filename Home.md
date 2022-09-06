@@ -10,5 +10,4 @@ Packages/npm
 Vite
 Linting?
 
-
 [Let's get started](terminal-01)
