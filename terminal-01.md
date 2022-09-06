@@ -23,6 +23,10 @@ TODO ### Options - and -- =
 
 TODO ### Hidden files
 
+TODO ### Profile file
+
+TODO ### VS Code terminal
+
 ### Autocomplete
 
 By using the `tab` key, you can trigger autocomplete on commands or file and folder names. Type part of the command or part of the path and press tab to autocomplete. This way you can save a lot of time, and you also avoid typing errors.

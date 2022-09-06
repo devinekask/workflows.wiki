@@ -9,3 +9,4 @@
 {"rule":"COMMA_PARENTHESIS_WHITESPACE","sentence":"^\\QOff course, you need a .gitignore file in your repo.\\E$"}
 {"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QOff course, you need a .gitignore file in your repo.\\E$"}
 {"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QOpen the txt-file in a text editor.\\E$"}
+{"rule":"COMMA_COMPOUND_SENTENCE","sentence":"^\\QOften the repositories of these packages are open source (but they don't have to be) This comes in handy when you stumble upon an issue and you need some help.\\E$"}
