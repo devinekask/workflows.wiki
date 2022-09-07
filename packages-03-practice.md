@@ -126,7 +126,7 @@ Hello Node.js
 
 Ok, I admit, the difference is not overwhelming. But in a while, we will need different settings for our projects to run local or in production and then these will be a huge time saver. Same thing for testing: we can write code that tests our code. With a test script we can set up a temporary database that gets filled with test data and erased afterwards. This would be annoying if this would happen on our local development database every time.
 
-There is one litte advantage tough, we didn't choose 'start' arbitrary as the name of our script. Since it is so common to run a 'start' script. One can just write...
+There is one little advantage tough, we didn't choose 'start' arbitrary as the name of our script. Since it is so common to run a 'start' script. One can just write...
 
 ```bash
 npm start

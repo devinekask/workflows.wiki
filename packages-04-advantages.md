@@ -52,7 +52,7 @@ Nope, all good!
 
 Now let us have a look at all those extra packages, check the contents of the node_modules directory. There are a lot of packages over there. That's because 'ora' depends on a couple of packages itself. You can see this on [the npmjs page](https://www.npmjs.com/package/ora?activeTab=dependencies) or in its [package.json](https://github.com/sindresorhus/ora/blob/main/package.json)
 
-Notice there are "dependencies" and "devDependencies". Dependencies are needed to run the script itself. DevDependencies are for development purpouses and not necessary in a production build. For instance, the author of this package uses [ava](https://www.npmjs.com/package/ava) to test the code of this package.
+Notice there are "dependencies" and "devDependencies". Dependencies are needed to run the script itself. DevDependencies are for development purposes and not necessary in a production build. For instance, the author of this package uses [ava](https://www.npmjs.com/package/ava) to test the code of this package.
 
 ## Install
 
@@ -92,10 +92,10 @@ Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'nanoid' imported from /Users/
 Node.js v18.8.0
 ```
 
-(If you don't get this error and everything works just fine, that probably means you have installed nanoid somewhere up in the file tree)
+(If you don't get this error and everything works just fine, that probably means you have installed nanoid somewhere else up in the file tree)
 
-Now what? How can we get our project up and running again. This isn't a problem at all, in fact this is what we want to achieve. By running `npm install` we can install all the packages listed in the `package.json` according to their version numbers listed. This way we can share project with each other without including that large node_modules folder. Make sure you **include node_modules/ in the .gitignore** of your project. You don't want to version control this directory, it is not necessary.
-To make things even more clear: never hand in a project with the node_modules included, it is not necessary!
+Now what? How can we get our project up and running again? This isn't a problem at all, in fact this is what we want to achieve. By running `npm install` we can install all the packages listed in the `package.json` according to their version numbers listed. This way we can share a project with each other without including that large node_modules folder. Make sure you **include node_modules/ in the .gitignore** of your project. You don't want to version control this directory, it is not necessary.
+To make things even more clear: never hand in a project with the node_modules included, this is not necessary!
 
 ```bash
 $ npm install
@@ -116,3 +116,43 @@ Hello Node.js The id is: eAKBUmelPv5LDTyOuJdP3
 ```
 
 Maybe you have to refresh the VS Code file explorer, but you can see the node_modules directory is back with all its content.
+
+## Uninstall
+
+If you want to get rid of a package, you can remove it from the `package.json` dependencies (and run `npm install` again) or you can remove one with the `uninstall` command. Let us remove ora since we don't use it afterall.
+
+```bash
+$ npm uninstall ora
+
+removed 25 packages, and audited 2 packages in 539ms
+
+found 0 vulnerabilities
+```
+
+## Versioning
+
+A quick sidestep about those version numbers. These are not arbitrary but following a certain standard called [semver](https://semver.org/) and are structured like "MAJOR.MINOR.PATCH"
+
+- MAJOR version when there are incompatible changes
+- MINOR version when new functionality is added in a backwards compatible manner
+- PATCH version when there are backwards compatible bug fixes
+
+This means -at least in theory- that you can safely update minor and patch changes. When there is a major update, you should reach out to the documentation for that package to see if there is some kind of upgrade guide.
+
+When you look at the dependencies in the `package.json`, you can see which version is desired. Often these are proceeded by symbols like `~` or `^` These all have special meanings which you can [read about here](https://github.com/npm/node-semver#versions) in detail.
+
+## Version Control
+
+Just to make things clear:
+
+- node_modules: do **not** include in version control
+- package.json: _do_ include in version control
+- package-lock.json: _do_ include in version control
+
+The package-lock.json file is auto generated en keeps track of all the packages installed in your project. For instance: it is perfectly possible that two separate packages both need the same dependency. Npm then decides which version to install en keeps track of this in the lock file. So this can speed tings up in successive installations.
+
+
+
+---
+
+[Next: npx](packages-05-npx)
