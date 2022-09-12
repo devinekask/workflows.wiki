@@ -19,6 +19,12 @@ The following commands should be easy for any developer to use:
 - `cat filename`: display the contents of a particular file in your terminal window.
 - `echo "hello world"`: display the text between the quotes in the terminal window.
 
+### Dollar sign
+
+When providing examples of command line commands and output, a dollar sign is used to indicate the difference between a command and output. A `$` means that you have to run that command.
+
+When a fragment only contains commands, no dollar signs are used.
+
 ### Terminal app
 
 You can find your terminal in your Applications -> Utilities folder. It might come in handy to put this in your dock.
@@ -140,12 +146,6 @@ You can also write output from a command to a file, using the `>` character:
 
 - `ls > test.txt` will write the output of the ls command to a file called test.txt.
 - `echo "hello world" > hello.txt` will write the output of the echo command (the text "hello world") to a file called hello.txt.
-
-### Dollar sign
-
-When providing examples of command line commands and output, a dollar sign is used to indicate the difference between a command and output. A `$` means that you have to run that command.
-
-When a fragment only contains commands, no dollar signs are used.
 
 ## Warning
 
