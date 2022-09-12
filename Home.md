@@ -1,6 +1,6 @@
 # Web3 - Tools
 
-As developers, we need a lot of tools in our workflow.
+As developers, we need a lot of tools in our workflow, let us get to know them:
 
 - [Terminal](terminal-01)
 - [Git](git-01-intro)
