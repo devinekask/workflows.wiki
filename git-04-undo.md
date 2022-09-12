@@ -159,4 +159,4 @@ You will only use such a `git reset` command to undo local commits. Once you're 
 
 ---
 
-[Next: Ignoring files](05-ignore)
+[Next: Ignoring files](git-05-ignore)

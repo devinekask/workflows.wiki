@@ -71,7 +71,7 @@ Ok to proceed? (y)
 
 ## A more useful example
 
-Making a cow speak is not something you want to put on your resume. A better use case for `npx` is `gitignore` which add a .gitignore file to your project, especially tailored for your type of project.
+Making a cow speak wont't add any additional value to your resume. A better use case for `npx` is `gitignore` which add a .gitignore file to your project, especially tailored for your type of project.
 
 ```bash
 $ npx gitignore
@@ -89,3 +89,5 @@ We need to add a type run `npx gitignore -types`, visit the url or just follow o
 $ npx gitignore node
 Created .gitignore file for flag type node.
 ```
+
+And there you have it, a .gitignore file in your project.

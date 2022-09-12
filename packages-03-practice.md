@@ -2,7 +2,7 @@
 
 Let us create a project where we make use of npm.
 
-Create an empty directory en open it in VS Code. You can do this via the command line if you [set it up correctly](https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line)
+Create an empty directory en open it in VS Code.
 
 ```bash
 mkdir hellonpm
