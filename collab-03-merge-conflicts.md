@@ -147,4 +147,4 @@ If you like a more visual way, you can [resolve merge conflicts in VS Code](http
 
 ---
 
-[Next Modules and Packages](packages-01-modules.md)
+[Next Modules and Packages](packages-01-modules)
