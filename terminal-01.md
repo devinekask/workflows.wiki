@@ -151,6 +151,10 @@ You can also write output from a command to a file, using the `>` character:
 
 Do not just copy-paste terminal statements without understanding what they do. If you are not sure, try to grasp them by using a tool like <https://explainshell.com/>
 
+## Resources
+
+- [Linux command line for you and me!](https://lym.readthedocs.io/en/latest/)
+
 ---
 
 [Next: Git intro](git-01-intro)
