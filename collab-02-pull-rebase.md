@@ -14,7 +14,7 @@ cd project_2
 Execute the git clone command to get the online repository (just change the url to your own repository)
 
 ```bash
-$ git clone https://github.com/demouser/hellogit
+$ git clone git@github.com:demouser/hellogit
 Cloning into 'hellogit'...
 remote: Enumerating objects: 22, done.
 remote: Counting objects: 100% (22/22), done.
@@ -49,7 +49,7 @@ Compressing objects: 100% (2/2), done.
 Writing objects: 100% (3/3), 300 bytes | 300.00 KiB/s, done.
 Total 3 (delta 1), reused 0 (delta 0)
 remote: Resolving deltas: 100% (1/1), completed with 1 local object.
-To https://github.com/demouser/hellogit.git
+To git@github.com:demouser/hellogit.git
     a8515e0..3dc1c52  main -> main
 ```
 
@@ -64,9 +64,9 @@ project_2 $ git commit -m "added project2.txt file"
  create mode 100644 project2.txt
 
 project_2 $ git push
-To https://github.com/demouser/hellogit
+To git@github.com:demouser/hellogit
  ! [rejected]        main -> main (fetch first)
-error: failed to push some refs to 'https://github.com/demouser/hellogit'
+error: failed to push some refs to 'git@github.com:demouser/hellogit'
 hint: Updates were rejected because the remote contains work that you do
 hint: not have locally. This is usually caused by another repository pushing
 hint: to the same ref. You may want to first integrate the remote changes
@@ -88,7 +88,7 @@ remote: Counting objects: 100% (4/4), done.
 remote: Compressing objects: 100% (1/1), done.
 remote: Total 3 (delta 1), reused 3 (delta 1), pack-reused 0
 Unpacking objects: 100% (3/3), done.
-From https://github.com/demouser/hellogit
+From git@github.com:demouser/hellogit
     a8515e0..3dc1c52  main       -> origin/main
 Merge made by the 'recursive' strategy.
   project.txt | 1 +
@@ -116,7 +116,7 @@ Compressing objects: 100% (4/4), done.
 Writing objects: 100% (5/5), 551 bytes | 551.00 KiB/s, done.
 Total 5 (delta 2), reused 0 (delta 0)
 remote: Resolving deltas: 100% (2/2), completed with 1 local object.
-To https://github.com/demouser/hellogit
+To git@github.com:demouser/hellogit
     3dc1c52..c18628a  main -> main
 ```
 
@@ -129,7 +129,7 @@ remote: Counting objects: 100% (7/7), done.
 remote: Compressing objects: 100% (2/2), done.
 remote: Total 5 (delta 2), reused 5 (delta 2), pack-reused 0
 Unpacking objects: 100% (5/5), done.
-From https://github.com/demouser/hellogit
+From git@github.com:demouser/hellogit
     3dc1c52..c18628a  main       -> origin/main
 Updating 3dc1c52..c18628a
 Fast-forward
@@ -162,7 +162,7 @@ Compressing objects: 100% (2/2), done.
 Writing objects: 100% (2/2), 233 bytes | 233.00 KiB/s, done.
 Total 2 (delta 1), reused 0 (delta 0)
 remote: Resolving deltas: 100% (1/1), completed with 1 local object.
-To https://github.com/demouser/hellogit.git
+To git@github.com:demouser/hellogit.git
    c18628a..de80b79  main -> main
 ```
 
@@ -182,7 +182,7 @@ remote: Counting objects: 100% (3/3), done.
 remote: Compressing objects: 100% (1/1), done.
 remote: Total 2 (delta 1), reused 2 (delta 1), pack-reused 0
 Unpacking objects: 100% (2/2), done.
-From https://github.com/demouser/hellogit
+From git@github.com:demouser/hellogit
    c18628a..de80b79  main   ->  origin/main
 First, rewinding head to replay your work on top of it...
 Applying: removed project2.txt

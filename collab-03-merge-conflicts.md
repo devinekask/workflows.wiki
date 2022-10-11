@@ -19,7 +19,7 @@ Compressing objects: 100% (2/2), done.
 Writing objects: 100% (3/3), 284 bytes | 284.00 KiB/s, done.
 Total 3 (delta 1), reused 0 (delta 0)
 remote: Resolving deltas: 100% (1/1), completed with 1 local object.
-To https://github.com/demouser/hellogit.git
+To git@github.com:demouser/hellogit.git
     8f2400d..f1c4e08  main -> main
 ```
 
@@ -33,9 +33,9 @@ project_2 $ git commit -m "changed hello.txt in project2"
   1 file changed, 1 insertion(+), 1 deletion(-)
 
 project_2 $ git push
-To https://github.com/demouser/hellogit
+To git@github.com:demouser/hellogit
   ! [rejected]        main -> main (fetch first)
-error: failed to push some refs to 'https://github.com/demouser/hellogit'
+error: failed to push some refs to 'git@github.com:demouser/hellogit'
 hint: Updates were rejected because the remote contains work that you do
 hint: not have locally. This is usually caused by another repository pushing
 hint: to the same ref. You may want to first integrate the remote changes
@@ -52,7 +52,7 @@ remote: Counting objects: 100% (5/5), done.
 remote: Compressing objects: 100% (1/1), done.
 remote: Total 3 (delta 1), reused 3 (delta 1), pack-reused 0
 Unpacking objects: 100% (3/3), done.
-From https://github.com/demouser/hellogit
+From git@github.com:demouser/hellogit
     8f2400d..f1c4e08  main       -> origin/main
 First, rewinding head to replay your work on top of it...
 Applying: chenged hello.txt in project2
@@ -135,7 +135,7 @@ Delta compression using up to 8 threads.
 Compressing objects: 100% (2/2), done.
 Writing objects: 100% (3/3), 326 bytes, done.
 Total 3 (delta 0), reused 0 (delta 0)
-To https://github.com/demouser/hellogit
+To git@github.com:demouser/hellogit
     7f3b200..920c81f  main -> main
 ```
 

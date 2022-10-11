@@ -19,11 +19,82 @@ git config --global user.name "Your Name Here"
 git config --global user.email "your_email@student.howest.be"
 ```
 
-Next, we configure git to sue our OSX keychain to store passwords:
+## SSH key
+
+The next steps are a summary of [this guide](https://docs.github.com/en/authentication/connecting-to-github-with-ssh) When things should be unclear, you can read the guide in more detail.
+
+To authenticate yourself with GitHub, you need to create an SSH key. This is a key that is stored on your computer and is used to authenticate yourself with GitHub. You can create a key with the following command:
 
 ```bash
-git config --global credential.helper osxkeychain
+ssh-keygen -t ed25519 -C "your_email@student.howest.be"
 ```
+
+When asked for the location of the key, you can give the key a more describing name:
+
+```bash
+> Enter a file in which to save the key (/Users/YOU/.ssh/id_ALGORITHM: [Press enter]
+$ /Users/YOUR NAME/.ssh/github
+```
+
+You can press enter to leave the passphrase empty (this can be a security issue).
+
+Now go to your .ssh directory to check if everything is there. You should see (at least) 2 files: `github` and `github.pub`
+
+```bash
+cd
+cd .ssh
+ls -al
+```
+
+### SSH agent
+
+Make sure you are still in de .ssh directory.
+
+Create a `config` file if there isn't one yet:
+
+```bash
+touch config
+```
+
+And open it in the editor of your choice.
+
+```bash
+code config
+```
+
+Now add this to the config file and save it:
+
+```config
+Host *
+  AddKeysToAgent yes
+  IdentityFile ~/.ssh/github
+```
+
+(note that we did't added the UseKeychain option -as mentioned in the guide- since we are not using a passphrase)
+
+Now we can add the key to the ssh-agent:
+
+```bash
+ssh-add github
+```
+
+### Adding the key to GitHub
+
+Copy the contents of the public key (make sure you are in the .ssh directory)
+
+```bash
+pbcopy < github.pub
+```
+
+On Github, go to Settings -> SSH and GPG keys -> New/add SSH key -> Give it a descriptive name (e.g. "Macbook") -> Paste the key -> Add SSH key
+
+You can test if everything is working by running the following command:
+
+```bash
+ssh -T git@github.com
+```
+
+Remember to choose the SSH option (instead of the HTTPS option) when cloning a repository.
 
 ## Create repository & first push
 
@@ -31,14 +102,10 @@ Login to your GitHub account, and click the "New repository" button. Choose a na
 
 Don't add a `readm.md` or a `.gitignore` file yet. Since we will sync this repo with an existing one (the one we created in a previous chapter) things will get complicated if there are files on both ends. (It is definitely possible to fix this, but we won't go in to that now) If you would start completely from scratch, this wouldn't be an issue.
 
-TODO git pull origin master --allow-unrelated-histories
-
-Off course, you need a .gitignore file in your repo. If it isn't there yet, go and create one now in your local repository, add necessary files and directories you don't want to commit. Don't forget to commit this .gitignore file itself.
-
 Open a terminal window and navigate via `cd` commands to the directory of the git repository containing the "hello world" files. We will make sure that we can synchronize our local repository via GitHub, by adding a "remote". A remote is a location where you can synchronize a git repository:
 
 ```bash
-$ git remote add origin https://github.com/demouser/hellogit.git
+$ git remote add origin git@github.com:demouser/hellogit.git
 $ git push -u origin main
 Enumerating objects: 17, done.
 Counting objects: 100% (17/17), done.
@@ -47,7 +114,7 @@ Compressing objects: 100% (10/10), done.
 Writing objects: 100% (17/17), 8.98 KiB | 4.49 MiB/s, done.
 Total 17 (delta 1), reused 0 (delta 0)
 remote: Resolving deltas: 100% (1/1), done.
-To https://github.com/demouser/hellogit.git
+To git@github.com:demouser/hellogit.git
     * [new branch]      main -> main
 Branch 'main' set up to track remote branch 'main' from 'origin'.
 ```
@@ -99,7 +166,7 @@ Compressing objects: 100% (4/4), done.
 Writing objects: 100% (5/5), 488 bytes | 488.00 KiB/s, done.
 Total 5 (delta 2), reused 0 (delta 0)
 remote: Resolving deltas: 100% (2/2), completed with 1 local object.
-To https://github.com/demouser/hellogit.git
+To git@github.com:demouser/hellogit.git
     f1e8b69..a8515e0  main -> main
 ```
 
