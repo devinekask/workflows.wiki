@@ -32,7 +32,7 @@ ssh-keygen -t ed25519 -C "your_email@student.howest.be"
 When asked for the location of the key, you can give the key a more describing name:
 
 ```bash
-> Enter a file in which to save the key (/Users/YOU/.ssh/id_ALGORITHM: [Press enter]
+> Enter a file in which to save the key (/Users/YOU/.ssh/id_ALGORITHM): 
 $ /Users/YOUR NAME/.ssh/github
 ```
 
