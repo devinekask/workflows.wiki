@@ -7,6 +7,6 @@ As developers, we need a lot of tools in our workflow, let us get to know them:
 - [Collaboration](collab-01-github-push)
   - TODO git pull origin master --allow-unrelated-histories
 - [Packages/npm](packages-01-modules)
-- TODO Vite
+- [Vite](vite-01-intro)
 - TODO Linting
 - TODO Homebrew
