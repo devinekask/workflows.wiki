@@ -16,4 +16,4 @@
   - [packages in practice](packages-03-practice)
   - [advantages](packages-04-advantages)
   - [npx](packages-05-npx)
-- [Vite](vite-01-intro.md)
+- [Vite](vite-01-intro)
