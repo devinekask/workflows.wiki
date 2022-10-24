@@ -17,3 +17,4 @@
   - [advantages](packages-04-advantages)
   - [npx](packages-05-npx)
 - [Vite](vite-01-intro)
+- [Homebrew](homebrew-01-intro)

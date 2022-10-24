@@ -8,5 +8,5 @@ As developers, we need a lot of tools in our workflow, let us get to know them:
   - TODO git pull origin master --allow-unrelated-histories
 - [Packages/npm](packages-01-modules)
 - [Vite](vite-01-intro)
+- [Homebrew](homebrew-01-intro)
 - TODO Linting
-- TODO Homebrew
