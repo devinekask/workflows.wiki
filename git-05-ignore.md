@@ -21,8 +21,6 @@ If everything went well, you should have a file structure like this:
         `-- forgetaboutme
 ```
 
-(We've created this by using the `tree` command 😉)
-
 We will commit everything, including `notme`, "by accident" to set it straight afterwards
 
 ```bash
